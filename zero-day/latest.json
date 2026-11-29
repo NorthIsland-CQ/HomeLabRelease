@@ -1,0 +1,17 @@
+{
+    "schemaVersion":  1,
+    "applicationId":  "com.tomocat.zeroday",
+    "version":  "1.0.0",
+    "versionCode":  1,
+    "releaseNotes":  "# Zero Day 1.0.0\n\n- 支持倒计时管理和自定义背景图片。\n- 隐秘相册默认加载缩略图，打开照片后加载原图。\n- 优化相册打开速度、照片解密和内存使用。\n\n本次提供 Android Release 安装包及版本信息文件，应用内检查更新入口尚未接入。",
+    "apkUrl":  "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/zero-day-v1.0.0/zero-day-1.0.0-1.apk",
+    "sizeBytes":  54664027,
+    "sha256":  "13cd3e19542ab876644bbc93e9f6c24345d50d6750f6150154a48c0742249cef",
+    "signingCertificateSha256":  "173bac39fa0e4e9d78616bee32c47ec3cc9209f478e6ca6536c15efe9f688472",
+    "minSdkVersion":  24,
+    "supportedAbis":  [
+                          "arm64-v8a",
+                          "armeabi-v7a",
+                          "x86_64"
+                      ]
+}
