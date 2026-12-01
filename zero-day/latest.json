@@ -3,7 +3,7 @@
     "applicationId":  "com.tomocat.zeroday",
     "version":  "1.0.1",
     "versionCode":  2,
-    "releaseNotes":  "# Zero Day 1.0.1\n\n- 设置新增「检查更新」，可查看最新版本、更新说明和安装包大小。\n- 支持下载进度、取消和失败重试，下载完成后通过 Android 系统安装器确认更新。\n- 安装前校验文件大小、SHA-256、包名、版本号和现有应用签名，不兼容时停止更新。\n- 沿用原有包名、签名和数据格式，不卸载应用、不清除倒计时、照片、加密凭据或设置。\n\n## 从旧版升级\n\n1.0.0 尚无应用内更新入口，首次需手动打开本版 APK，按系统提示覆盖安装。\n请勿卸载已有应用；若系统提示签名或安装冲突，请停止安装，保留现有数据。\n安装本版后，后续版本可在设置的「检查更新」中下载并安装。",
+    "releaseNotes":  "1.0.1",
     "apkUrl":  "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/zero-day-v1.0.1/zero-day-1.0.1-2.apk",
     "sizeBytes":  55549347,
     "sha256":  "55ebacd963a9f98762a4eaff0784edff1a4ab07630487a4a4e54cfa9583cb752",
