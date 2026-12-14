@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "machine-bootstrap",
+  "version": "0.2.0",
+  "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/machine-bootstrap-v0.2.0/install.sh",
+  "sizeBytes": 6255,
+  "sha256": "b95244a2f0e42d4011a25e865ae0843521be85732500850d414bd1ebf18dfd4a",
+  "assets": {
+    "install.sh": {
+      "sizeBytes": 6255,
+      "sha256": "b95244a2f0e42d4011a25e865ae0843521be85732500850d414bd1ebf18dfd4a"
+    },
+    "machine-bootstrap.tar.gz": {
+      "sizeBytes": 3468,
+      "sha256": "7a57b6d3d523b1f1c950db314c8b156912ed37763beb48e17d9105042db7a9f1"
+    },
+    "SHA256SUMS": {
+      "sizeBytes": 168,
+      "sha256": "bb7f721cbf91381dcbd6661fe7e5430f3848dac1b76d01773b906acc0ba0f57c"
+    }
+  }
+}
