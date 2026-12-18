@@ -1,8 +1,26 @@
 {
   "schema": 1,
   "product": "com.utools.toolbox/win32-x64",
-  "version": "0.1.17",
-  "size": 95779988,
-  "sha256": "eb61c1665aaf3a413b528dddf7c121f8974d2f4230967848b1c25f126eb2501a",
-  "notes": "uTools 0.1.17"
+  "version": "0.1.18",
+  "size": 102502536,
+  "sha256": "b16b4b50460a6e6c8e9c29102eb32237e5f845abf407aa044084ab5b02259c48",
+  "notes": "uTools 0.1.18",
+  "platforms": {
+    "darwin-arm64": {
+      "schema": 1,
+      "product": "com.utools.toolbox/darwin-arm64",
+      "version": "0.1.18",
+      "size": 123256526,
+      "sha256": "4a2e2683fd9a83ebea994fb7ff6fe5fba7922767d2e71f118252fa67a7e91c69",
+      "notes": "uTools 0.1.18"
+    },
+    "darwin-x64": {
+      "schema": 1,
+      "product": "com.utools.toolbox/darwin-x64",
+      "version": "0.1.18",
+      "size": 128502263,
+      "sha256": "1c445f9f9c84ecff09324a144f9567c78121a3ee85c6e41f8a11b7b5131776af",
+      "notes": "uTools 0.1.18"
+    }
+  }
 }
