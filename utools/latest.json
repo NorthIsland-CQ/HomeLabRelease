@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "com.utools.toolbox/win32-x64",
-  "version": "0.1.18",
-  "size": 102502536,
-  "sha256": "b16b4b50460a6e6c8e9c29102eb32237e5f845abf407aa044084ab5b02259c48",
-  "notes": "uTools 0.1.18",
+  "version": "0.1.19",
+  "size": 102506583,
+  "sha256": "0c2c3cb0fdbbbd7aa26161332c692410a8d735dd955306801c380c3237efe6aa",
+  "notes": "uTools 0.1.19",
   "platforms": {
     "darwin-arm64": {
       "schema": 1,
       "product": "com.utools.toolbox/darwin-arm64",
-      "version": "0.1.18",
-      "size": 123256526,
-      "sha256": "4a2e2683fd9a83ebea994fb7ff6fe5fba7922767d2e71f118252fa67a7e91c69",
-      "notes": "uTools 0.1.18"
+      "version": "0.1.19",
+      "size": 123256531,
+      "sha256": "6558d749c39cba3db923abbf37439b2900b6afbbc863e7cfda5d6ce6fc5a5fb2",
+      "notes": "uTools 0.1.19"
     },
     "darwin-x64": {
       "schema": 1,
       "product": "com.utools.toolbox/darwin-x64",
-      "version": "0.1.18",
-      "size": 128502263,
-      "sha256": "1c445f9f9c84ecff09324a144f9567c78121a3ee85c6e41f8a11b7b5131776af",
-      "notes": "uTools 0.1.18"
+      "version": "0.1.19",
+      "size": 128502268,
+      "sha256": "9539e6bdfb9191c5bd85e5737dfa8c222c96777edf89182246d01b133877c1c0",
+      "notes": "uTools 0.1.19"
     }
   }
 }
