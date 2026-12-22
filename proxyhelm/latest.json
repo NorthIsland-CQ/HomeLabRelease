@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "applicationId": "proxyhelm",
-  "version": "0.4.0",
-  "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/proxyhelm-v0.4.0/install.sh",
-  "sizeBytes": 397812,
-  "sha256": "69eab34ae48b0120591b11f6bc61079bc99f08c1e516876a67f50d32803b88f0"
+  "version": "0.4.1",
+  "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/proxyhelm-latest/install.sh",
+  "sizeBytes": 399282,
+  "sha256": "3753918093bed5325d146f55a63e9bdfd1ad66c585a37109c287c3e0635b6984"
 }
