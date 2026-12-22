@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.tomocat.miao",
-  "version": "0.1.3",
-  "versionCode": 1003,
+  "version": "0.1.4",
+  "versionCode": 1004,
   "apkUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/miao-latest/miao-latest.apk",
-  "sizeBytes": 77481467,
-  "sha256": "fd3bcf5d7d94f0ca77f6f1502fefb6e9356b57146f1bcdfc0b57a3666d8d1539",
+  "sizeBytes": 77498751,
+  "sha256": "637b657589285f866fb73c0403885bed5033836576b5f434ada377d9c9e8ad94",
   "signingCertificateSha256": "cf1a40ba35e66d686d20c6d3dc1a943ef133641e6cfa2020c3c8735eb8d39978",
   "minSdkVersion": 24,
   "supportedAbis": [
