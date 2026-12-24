@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "applicationId": "relay-monitor",
-  "version": "0.6.15",
+  "version": "0.6.17",
   "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/relay-monitor-latest/install.sh",
   "sizeBytes": 6349,
   "sha256": "8440c6226b5dbaf2c7d26107c4b966c8e3d143c8fdb373d14c9c051205520608",
   "assets": {
     "SHA256SUMS": {
       "sizeBytes": 164,
-      "sha256": "8673fc96187af0acbc46a6ca9e3eeac3dc22d43dcb75c22c17642a10d103568b"
+      "sha256": "d151ea4e56932b4aafe24a7825a26380da68b0e44d8b1b2c32ee1c395c8daf49"
     },
     "install.sh": {
       "sizeBytes": 6349,
       "sha256": "8440c6226b5dbaf2c7d26107c4b966c8e3d143c8fdb373d14c9c051205520608"
     },
     "relay-monitor.tar.gz": {
-      "sizeBytes": 10350330,
-      "sha256": "95cd19ff4f07f4db075d8e5b285cf4e07875428bdde4ecb30ff7db5426bb0458"
+      "sizeBytes": 10388598,
+      "sha256": "264898a283c231c22da011e53c60aec6a53954d3d0830c45748fa761d93e0014"
     }
   }
 }
