@@ -54,10 +54,13 @@ import sys
 directory = pathlib.Path(sys.argv[1])
 manifest = json.loads((directory / 'latest.json').read_text())
 version = manifest['version']
-base = f'https://github.com/{sys.argv[2]}/releases/download/machine-bootstrap-v{version}'
+prefix = f'https://github.com/{sys.argv[2]}/releases/download/'
+allowed = (f'{prefix}machine-bootstrap-latest/install.sh',
+           f'{prefix}machine-bootstrap-v{version}/install.sh')
+install_url = manifest['installUrl']
 if (manifest['schemaVersion'] != 1 or manifest['applicationId'] != 'machine-bootstrap'
         or not re.fullmatch(r'(?:0|[1-9][0-9]*)(?:\.(?:0|[1-9][0-9]*)){2}', version)
-        or manifest['installUrl'] != f'{base}/install.sh'
+        or install_url not in allowed
         or manifest['sha256'] != manifest['assets']['install.sh']['sha256']
         or manifest['sizeBytes'] != manifest['assets']['install.sh']['sizeBytes']):
     sys.exit('MachineBootstrap 版本清单无效。')
@@ -68,10 +71,11 @@ with (directory / 'expected').open('w') as checksums:
                 or type(asset['sizeBytes']) is not int or asset['sizeBytes'] <= 0):
             sys.exit('附件摘要或大小无效。')
         print(name, asset['sizeBytes'], asset['sha256'], file=checksums)
+(directory / 'download-root').write_text(install_url.removesuffix('/install.sh'))
 print(f'v{version}')
 PY
     ) || fail '读取版本清单失败。'
-    download_root="https://github.com/$repository/releases/download/machine-bootstrap-$version"
+    download_root=$(< "$directory/download-root")
     while read -r file size digest; do
         download "$download_root/$file" "$directory/$file"
         [[ $(stat -c %s "$directory/$file") == "$size" ]] || fail "$file 大小不符。"

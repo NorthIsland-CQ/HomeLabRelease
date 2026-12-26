@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "applicationId": "machine-bootstrap",
-  "version": "0.2.0",
-  "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/machine-bootstrap-v0.2.0/install.sh",
-  "sizeBytes": 6255,
-  "sha256": "b95244a2f0e42d4011a25e865ae0843521be85732500850d414bd1ebf18dfd4a",
+  "version": "0.2.1",
+  "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/machine-bootstrap-latest/install.sh",
+  "sizeBytes": 6404,
+  "sha256": "4628db3bd450aa9c95c01473f74af4da382dc8c3234ebbb3754862513dea7776",
   "assets": {
     "install.sh": {
-      "sizeBytes": 6255,
-      "sha256": "b95244a2f0e42d4011a25e865ae0843521be85732500850d414bd1ebf18dfd4a"
+      "sizeBytes": 6404,
+      "sha256": "4628db3bd450aa9c95c01473f74af4da382dc8c3234ebbb3754862513dea7776"
     },
     "machine-bootstrap.tar.gz": {
-      "sizeBytes": 3468,
-      "sha256": "7a57b6d3d523b1f1c950db314c8b156912ed37763beb48e17d9105042db7a9f1"
+      "sizeBytes": 3528,
+      "sha256": "33167b7960eb0cd6ecd6c78fb69b81cdd29bab969e9ae85a7d5a929663b1202f"
     },
     "SHA256SUMS": {
       "sizeBytes": 168,
-      "sha256": "bb7f721cbf91381dcbd6661fe7e5430f3848dac1b76d01773b906acc0ba0f57c"
+      "sha256": "68e2d95bc6342da547e5474c5e0059f9079d9b89445dfa759d0d88e79be2d5df"
     }
   }
 }
