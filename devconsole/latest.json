@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
   "applicationId": "devconsole",
-  "version": "0.1.4",
+  "version": "0.2.0",
   "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/devconsole-latest/install.sh",
-  "sizeBytes": 6058,
-  "sha256": "ba71e842b3b531d541b01f338c65a8024c2989ad794c003827fd59b35d3ca2a2",
+  "sizeBytes": 3955,
+  "sha256": "6fb80d905f2f83eeccc31f528b4ae268a55388b32616171ae7d483f8ca55bd04",
   "assets": {
     "devconsole-linux-amd64": {
-      "sizeBytes": 10407218,
-      "sha256": "f6ad791feaa012f40b92cfe2d4be2d79b65d20bfe97aa46a0337014d137e49ec"
+      "sizeBytes": 10642072,
+      "sha256": "bd421e24c082e762abf6f05dd3ce00e79f5d1c66e524d25e0cee2aee217d4a24"
     },
     "devconsole-linux-arm64": {
-      "sizeBytes": 9655079,
-      "sha256": "ed228f9243b542fafe939d4d97021b6068c7469f7919106cf30fa3625b9e8416"
+      "sizeBytes": 9902711,
+      "sha256": "42ed9b6103f97232b08713901375ab45b2db0bfb1afc705c3e69f1c463e6cf3f"
     },
     "install.sh": {
-      "sizeBytes": 6058,
-      "sha256": "ba71e842b3b531d541b01f338c65a8024c2989ad794c003827fd59b35d3ca2a2"
+      "sizeBytes": 3955,
+      "sha256": "6fb80d905f2f83eeccc31f528b4ae268a55388b32616171ae7d483f8ca55bd04"
     },
     "SHA256SUMS": {
       "sizeBytes": 333,
-      "sha256": "4eb2cc63b7ef8daf0960b4f13d6f8384f71e0362f1d11f9e81457ced3ec9936d"
+      "sha256": "ea0151e42f3d322f3a292f948683675ef0ec3e7355a1f8141df14abbc30c1bcf"
     },
     "latest.json": {
       "sizeBytes": 423,
-      "sha256": "439bceb3b9df3b8b36aa51cb102c0f46e0f89a6c719336ecdd2d9eeb536ca4ec"
+      "sha256": "51bf1deb85dd60074a859d7b4ad4cb0946fef054565bdd25cee7af0da7d4ca62"
     }
   }
 }
