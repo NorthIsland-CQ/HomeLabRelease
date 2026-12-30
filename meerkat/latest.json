@@ -1,18 +1,18 @@
 {
-  "version": "0.1.6",
-  "notes": "## 简体中文\n\n* 可在新建会话或已有会话中设置供应商的最大会话次数。默认不限次，设为 0 可暂停新启动。使用同一 Agent 和供应商的项目、模型及运行环境共享本机计数。\n* 每次尝试启动 Agent 时扣一次，失败或停止也计入。达到上限后阻止新启动，运行中的会话可以继续。重启应用后保留计数，可手动调整上限或清零。\n* 从 v0.1.1 或更早版本升级需手动安装一次，之后可免登录检查更新。更新包使用 Tauri 签名。安装包尚无 Windows Authenticode 或 Apple 开发者签名及公证。\n\n## English\n\n* Set a session limit for a provider when creating a session or from an existing session. The default is unlimited. Set it to zero to pause new launches. Projects, models and environments using the same agent and provider share a local count.\n* Each agent launch attempt counts, including failures and manual stops. Reaching the limit blocks new launches while active sessions continue. Counts persist across app restarts. You can change the limit or reset the count manually.\n* Install manually once if upgrading from v0.1.1 or earlier. Future update checks require no login. Updates use Tauri signatures. Installers lack Windows Authenticode, Apple Developer ID signing and notarization.",
+  "version": "0.1.7",
+  "notes": "## 简体中文\n\n* 本次仅更新版本号，功能与 v0.1.6 相同。使用 v0.1.6 的用户可点击「检查更新」获取此版本。\n* 从 v0.1.1 或更早版本升级需手动安装一次，之后可免登录检查更新。更新包使用 Tauri 签名。安装包尚无 Windows Authenticode 或 Apple 开发者签名及公证。\n\n## English\n\n* Only the version number has changed. Features are identical to v0.1.6. If you use v0.1.6, select “Check for updates” to get this release.\n* Install manually once if upgrading from v0.1.1 or earlier. Future update checks require no login. Updates use Tauri signatures. Installers lack Windows Authenticode, Apple Developer ID signing and notarization.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/meerkat-latest/Meerkat_0.1.6_x64-setup.exe",
-      "size": 3599554,
-      "sha256": "95b44fd554b73d16b77fe8027e57e53bba2d829f777ca176a395bb267c62c5a3",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN0I4WGEyRmcyeWhkZ0FQVTgzTDI5Qlg3ZCtTRWN5WUpsQ1hyV01iV3E1bzdUL3Y1RnBhU0dqOVpqSmJJeU1XdWRKUWd1TW54WitRWnlRdDJiQkJrLzNqTjBPR2VGU2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0NjIxCWZpbGU6TWVlcmthdF8wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKRW1OVEtGZldCTzQ3MFRHNWlaMjV4UVJBcmt2R0NjOGs3UzNQUGFUWlBISHdyNFVzYmtUei80bU1paWNoTDhHeDY3TXU3VU5uVmJBTldGMDBrZEdpREE9PQo="
+      "url": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/meerkat-latest/Meerkat_0.1.7_x64-setup.exe",
+      "size": 3593112,
+      "sha256": "06558f81b6824d7ca1d1298f9af57fa603efaa4b9b55730bc325ebebebf90126",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN0I4WGEyRmcyeWljZkVVRkIvZHZUa1BGc01aMXYzU3k1THFGZ0ZSTGxxbkFzakVBeTBySWlSN1Q3NHRUUC9wZnV2TE5oaXNHbGpyQmE1dWtvejAwMlYrZXUwQVlXK0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5OTE1CWZpbGU6TWVlcmthdF8wLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjcKdjhTTkt2RVNJU2dXMldPM2ZScGRyaWpXSjNoenJBNjlOSW9FV09UbjQ5WE1HRkxPTDNiQzFqdEJkOG4zSjJia1JBV3ZpTEJWQk8rWVZ1cFBIcUI4RFE9PQo="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/meerkat-latest/Meerkat_0.1.6_aarch64.app.tar.gz",
-      "size": 5112924,
-      "sha256": "d9f83eec868ce63dd3480dcb012ad428232b8184667327459261c4715d7f99ee",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN0I4WGEyRmcyeXBzWDdUejhxdFc2MnQ3ajlkZGsyS0RuS3NLZFROY3FhZ3Q4T05LMUZvTmhTR2pXWi9JYkkzVDVCNE1yeWtNQy90b1diREhka0g1S3NMKzY3dWdXMVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA0MTg2CWZpbGU6TWVlcmthdF8wLjEuNl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNgp3NzFxYklOa2ZFRHhMV2UvaXUrQ3BpVEhVWGtIeS9kSXFKdDIvZlpPSmJZZjdsdlVjUHFUZ3REK2l5VGV2cDN4T3BkZitFUlE5VHZraU5Hb3ZNNmlBZz09Cg=="
+      "url": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/meerkat-latest/Meerkat_0.1.7_aarch64.app.tar.gz",
+      "size": 5112983,
+      "sha256": "9f2f8ba35cfdd2bd27a4a0b7ee2227a86c71046d0d0de38c22451c924fdbb875",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN0I4WGEyRmcyeXJjQmVxak50dGdKNzNzK2Q0MDNNQjY0STczbExTdElmRTBodEplZTJPRVpZTFBUSk5JMkxzRE9XdHhSdUJRRkNLREI1bklmYlovVkFSWFc2OVpOdndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5MDUyCWZpbGU6TWVlcmthdF8wLjEuN19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNwplSmo2QlFIclZJUENQOVRyM09FRUVIZGJxZUk2QkExTHB4bkV6dzNVNmhKTFBOZ1dSbktzMU5pclliUVBnamlCTk1jUXNia2R0LzZ0eU0wTjNwOVZCZz09Cg=="
     }
   }
 }
