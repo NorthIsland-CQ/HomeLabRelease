@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.tomocat.miao",
+  "version": "0.1.11",
+  "versionCode": 1011,
+  "apkUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/sika-latest/sika-latest.apk",
+  "sizeBytes": 4596421,
+  "sha256": "158694a45aae81a33cf7cf1d47b6666191b96db0a6ff3a7b5edbe0175e03d2fe",
+  "signingCertificateSha256": "cf1a40ba35e66d686d20c6d3dc1a943ef133641e6cfa2020c3c8735eb8d39978",
+  "minSdkVersion": 24,
+  "supportedAbis": [
+    "arm64-v8a"
+  ]
+}
