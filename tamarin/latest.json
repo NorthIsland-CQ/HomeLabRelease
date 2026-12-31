@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "Tamarin",
+  "version": "0.1.4-dev",
+  "installUrl": "https://github.com/NorthIsland-CQ/HomeLabRelease/releases/download/tamarin-latest/Tamarin-Setup.exe",
+  "sizeBytes": 6360464,
+  "sha256": "f7bddb85443fd607f844ea4a49be0b93a9402ab22524a4db5d3312ebcaa65dd0",
+  "assets": {
+    "Tamarin-Setup.exe": {
+      "sizeBytes": 6360464,
+      "sha256": "f7bddb85443fd607f844ea4a49be0b93a9402ab22524a4db5d3312ebcaa65dd0"
+    }
+  }
+}
